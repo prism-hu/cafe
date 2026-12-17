@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>医学部正面玄関からサイエンスカフェへ ｜ PRISM-HU</title>
+<link rel="icon" href="assets/img/prism-hu.svg">
+<meta name="description" content="北海道大学医学部の正面玄関から中研究棟2階のサイエンスカフェへ。手前の階段と奥の階段を通る2つの道順を写真と字幕付き動画でご案内します。">
+<link rel="stylesheet" href="assets/css/guide.css">
+<link rel="stylesheet" href="assets/css/print.css" media="print">
+<link rel="preload" href="assets/img/entrance.webp" as="image">
+<noscript><style>.page,#print-pages,dialog{display:none!important}</style></noscript>
+<script defer src="assets/js/routes.js"></script>
+<script defer src="assets/js/floor.js"></script>
+<script defer src="assets/js/diagram.js"></script>
+<script defer src="assets/js/guide.js"></script>
+</head>
+<body class="A">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8.5 16 12l-6 3.5Z" fill="currentColor" stroke-width="1"/></symbol>
+<symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/></symbol>
+<symbol id="i-zoom" viewBox="0 0 24 24"><path d="M8 4H4v4M16 4h4v4M8 20H4v-4M16 20h4v-4"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7h.01"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M8 5H4v15h15v-4M10 14 20 4M12 4h8v8"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
+<symbol id="i-reload" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.5 7M3 4v7h7"/></symbol>
+</defs>
+</svg>
+<div class="page">
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="PRISM-HU サイエンスカフェのホームページ"><img class="mark" src="assets/img/prism-hu.svg" alt=""><b>PRISM-HU</b><span class="org">SCIENCE CAFÉ</span></a>
+    <div class="actions">
+      <button type="button" class="print"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-printer"/></svg>印刷</button>
+      <button type="button" class="movie" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-play"/></svg>動画で見る<span id="duration">42秒</span></button>
+    </div>
+  </header>
+  <main>
+    <div class="heading">
+      <div>
+        <h1>サイエンスカフェへの行き方</h1>
+        <div class="meta">
+          <span class="dest">医学部正面玄関 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg> 中研究棟 2F</span>
+          <span class="time"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-time"/></svg>徒歩約2分</span>
+        </div>
+      </div>
+      <nav aria-label="階段を選ぶ" class="routeSel">
+        <button class="A" type="button" data-route="A" aria-pressed="true"><span class="letter">A</span>手前の階段<small>おすすめ</small></button>
+        <button class="B" type="button" data-route="B" aria-pressed="false"><span class="letter">B</span>奥の階段</button>
+      </nav>
+    </div>
+    <div class="layout">
+      <div>
+        <article class="article" aria-label="写真で見る道順">
+          <figure class="stage" id="stage">
+            <div id="scene"></div>
+            <div class="tag"><span class="floor"></span><span class="where"></span></div>
+            <button type="button" class="zoom" aria-label="写真を拡大" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-zoom"/></svg></button>
+          </figure>
+          <div class="detail">
+            <div aria-live="polite" aria-atomic="true">
+              <div class="details"><h2 id="stepTitle"></h2><div class="index"></div></div>
+              <p id="instruction"></p>
+            </div>
+            <div class="transport">
+              <button type="button" class="previous"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-back"/></svg>前へ</button>
+              <button type="button" class="next"><span>次へ</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-next"/></svg></button>
+            </div>
+          </div>
+        </article>
+        <div class="under">
+          <button type="button" id="alternative"><span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg></button>
+          <button type="button" id="shortcut">道順一覧 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-down"/></svg></button>
+        </div>
+      </div>
+      <aside class="directions" id="directions" aria-labelledby="routeName">
+        <header><h3 id="routeName">道順</h3><span>目印から写真を選べます</span></header>
+        <div id="map"></div>
+        <nav class="stops" aria-label="写真を選ぶ"></nav>
+      </aside>
+    </div>
+  </main>
+  <footer class="notes">
+    <p class="info"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-info"/></svg>どちらも階段を使うルートです。階段では足元にご注意ください。エレベーターを使う場合は、Bのルートで進み、奥の階段の手前にあるエレベーターで2階へ上がってください。</p>
+    <div class="notes-links">
+      <a href="assets/pdf/cafe-guide.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-printer"/></svg>印刷用PDF（A4・2ページ）</a>
+      <a href="/">カフェの利用案内 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg></a>
+    </div>
+  </footer>
+  <div class="site-foot">
+    <a href="https://prism-hu.org/" target="_blank" rel="noopener" aria-label="PRISM-HU のホームページ（新しいタブで開きます）"><img src="assets/img/prism-hu-logo.png" width="160" height="48" alt="PRISM-HU"></a>
+  </div>
+</div>
+<dialog id="viewer" aria-labelledby="viewTitle">
+  <div class="dialogHead"><span id="viewTitle"></span><button type="button" aria-label="閉じる" id="close"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"/></svg></button></div>
+  <div id="full"></div>
+  <video id="film" playsinline preload="none" controls muted hidden></video>
+  <p id="video-error" class="video-help" hidden>再生できない場合は、<a id="mp4" href="assets/video/cafe-A.mp4">動画ファイルを開いてください</a>。</p>
+</dialog>
+<div id="print-pages"></div>
+
+<noscript>
+  <main class="no-script">
+    <h1>サイエンスカフェへの行き方</h1>
+    <p>医学部正面玄関から中研究棟2階まで徒歩約2分です。どちらのルートも階段を使います。エレベーターを使う場合は、奥の階段のルートで進み、階段の手前にあるエレベーターで2階へ上がってください。</p>
+    <ul>
+      <li><a href="assets/pdf/cafe-guide.pdf">写真付きの道順（PDF）</a></li>
+      <li><a href="assets/video/cafe-A.mp4">手前の階段からの動画（42秒）</a></li>
+      <li><a href="assets/video/cafe-B.mp4">奥の階段からの動画（43秒）</a></li>
+    </ul>
+  </main>
+</noscript>
+</body>
+</html>
