@@ -87,6 +87,56 @@
     .lp-title { font-size:22px; }
     .lead .catch { font-size:20px; }
   }
+
+  /* 道案内（/access/）へのボタン */
+  .cafe-wayfinding {
+    container-type: inline-size;
+    margin: 12px 0 0;
+  }
+  .cafe-wayfinding a.cafe-wayfinding__link {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    padding: 13px 16px;
+    border: 1px solid #d3e1f2;
+    border-radius: 10px;
+    color: #1e4d8c;
+    background: #f0f5fb;
+    text-align: left;
+    text-decoration: none;
+    font: inherit;
+  }
+  .cafe-wayfinding a:hover { border-color: #1e4d8c; background: #e7f0fc; }
+  .cafe-wayfinding a:focus-visible { outline: 3px solid #1e4d8c; outline-offset: 3px; }
+  .cafe-wayfinding svg { width: 25px; height: 25px; flex: 0 0 auto; }
+  .cafe-wayfinding .cafe-wayfinding__next { width: 19px; height: 19px; margin-left: auto; }
+  .cafe-wayfinding__label {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 2px 15px;
+    line-height: 1.45;
+  }
+  .cafe-wayfinding__label b { font-size: 16px; font-weight: 750; color: #143a6d; }
+  .cafe-wayfinding__label small { font-size: 13px; font-weight: 500; }
+  @container (max-width: 520px) {
+    .cafe-wayfinding a.cafe-wayfinding__link { gap: 10px; padding: 11px 12px; }
+    .cafe-wayfinding__label { display: grid; }
+    .cafe-wayfinding__label b { font-size: 15px; }
+    .cafe-wayfinding__label small { font-size: 12px; }
+    .cafe-wayfinding svg { width: 22px; height: 22px; }
+  }
+  @container (max-width: 330px) {
+    .cafe-wayfinding a.cafe-wayfinding__link { gap: 6px; padding: 10px 8px; }
+    .cafe-wayfinding__label b { font-size: 14px; }
+    .cafe-wayfinding .cafe-wayfinding__next { width: 15px; }
+  }
+  @container (max-width: 256px) {
+    .cafe-wayfinding svg:first-child { display: none; }
+    .cafe-wayfinding a.cafe-wayfinding__link { padding: 10px 12px; }
+  }
 </style>
 </head>
 <body>
@@ -99,6 +149,21 @@
 
       <div class="hero">
         <img src="img/entrance.jpg" width="1600" height="667" alt="サイエンスカフェの入口。ドアの横に SCIENCE CAFÉ の看板" fetchpriority="high">
+      </div>
+
+      <div class="cafe-wayfinding">
+        <a href="/access/" class="cafe-wayfinding__link">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/>
+          </svg>
+          <span class="cafe-wayfinding__label">
+            <b>医学部正面玄関からの行き方</b>
+            <small>中研究棟 2F まで徒歩約2分</small>
+          </span>
+          <svg class="cafe-wayfinding__next" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m9 5 7 7-7 7"/>
+          </svg>
+        </a>
       </div>
 
       <!-- 開催予定 -->
@@ -139,6 +204,7 @@
       <div class="item">
         <p class="t">場所・利用時間</p>
         <p>医学部中研究棟2F ／ 7:30〜20:00（土日も利用可。警備員の巡回タイミングにより前後する場合があります）</p>
+        <p class="gap"><a href="/access/">医学部正面玄関からの行き方を見る（徒歩約2分）</a></p>
       </div>
       <div class="item">
         <p class="t">過ごし方</p>
